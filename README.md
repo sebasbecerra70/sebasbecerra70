@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2026-11-29` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-11-29-retry-with-exponential-backoff): **Retry with exponential backoff and jitter** · TypeScript
 - `2026-11-28` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-11-28-dock-scheduling): **Dock Door Scheduler** · Supply Chain · greedy construction + local search
 - `2026-11-28` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-11-28-sudoku-solver): **Sudoku solver (backtracking + MRV)** · Python
 - `2026-11-27` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-11-27-sales-call-summarizer): **Sales Call Summarizer** · Business Development · LLM structured extraction with evidence verification, weighted health scoring
 - `2026-11-27` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-11-27-monotonic-stack-next-greater): **Monotonic stack (next greater element)** · C++
 - `2026-11-26` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-11-26-release-notes-generator): **Release Notes Generator** · Product · conventional-commit parsing, semver inference, guarded LLM rewrite
-- `2026-11-26` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-11-26-observer-pattern-price-alerts): **Observer pattern (stock price alerts)** · Java
 
-<sub>56 applied-AI projects · 56 algorithm entries · updated automatically every day</sub>
+<sub>56 applied-AI projects · 57 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
