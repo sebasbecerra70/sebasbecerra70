@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2026-11-30` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-11-30-visitor-pattern-expression-ast): **Visitor pattern (expression AST: eval, print, derivative)** · Java
 - `2026-11-29` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-11-29-rag-chunking-benchmark): **RAG Chunking Benchmark** · AI Engineering · BM25 retrieval evaluation, recall@k and MRR
 - `2026-11-29` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-11-29-retry-with-exponential-backoff): **Retry with exponential backoff and jitter** · TypeScript
 - `2026-11-28` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-11-28-dock-scheduling): **Dock Door Scheduler** · Supply Chain · greedy construction + local search
 - `2026-11-28` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-11-28-sudoku-solver): **Sudoku solver (backtracking + MRV)** · Python
 - `2026-11-27` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-11-27-sales-call-summarizer): **Sales Call Summarizer** · Business Development · LLM structured extraction with evidence verification, weighted health scoring
-- `2026-11-27` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-11-27-monotonic-stack-next-greater): **Monotonic stack (next greater element)** · C++
 
-<sub>57 applied-AI projects · 57 algorithm entries · updated automatically every day</sub>
+<sub>57 applied-AI projects · 58 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
