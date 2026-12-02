@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2026-12-02` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-12-02-discount-approval-agent): **Discount Approval Agent** · Business Development · rules engine + logistic regression + grounded LLM memo
+- `2026-12-02` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-02-huffman-coding): **Huffman coding (encode and decode)** · Python
 - `2026-12-01` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-12-01-bandit-experiments): **Bandit Experiments** · Product · multi-armed bandits + Monte Carlo simulation
 - `2026-12-01` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-01-largest-rectangle-histogram): **Largest rectangle in a histogram (and maximal rectangle)** · C++
 - `2026-11-30` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-11-30-hardware-refresh-planner): **Hardware Refresh Planner** · Data Center Ops · TCO/NPV model + knapsack DP + wait-for-next-gen option
 - `2026-11-30` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-11-30-visitor-pattern-expression-ast): **Visitor pattern (expression AST: eval, print, derivative)** · Java
-- `2026-11-29` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-11-29-rag-chunking-benchmark): **RAG Chunking Benchmark** · AI Engineering · BM25 retrieval evaluation, recall@k and MRR
-- `2026-11-29` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-11-29-retry-with-exponential-backoff): **Retry with exponential backoff and jitter** · TypeScript
 
-<sub>59 applied-AI projects · 59 algorithm entries · updated automatically every day</sub>
+<sub>60 applied-AI projects · 60 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
