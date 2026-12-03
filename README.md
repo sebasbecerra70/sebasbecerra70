@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2026-12-03` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-12-03-kpi-narrator): **KPI Narrator** · Operations · price-volume-mix variance + LLM narrative with faithfulness check
+- `2026-12-03` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-03-line-diff-lcs): **Line diff via longest common subsequence** · TypeScript
 - `2026-12-02` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-12-02-discount-approval-agent): **Discount Approval Agent** · Business Development · rules engine + logistic regression + grounded LLM memo
 - `2026-12-02` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-02-huffman-coding): **Huffman coding (encode and decode)** · Python
 - `2026-12-01` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-12-01-bandit-experiments): **Bandit Experiments** · Product · multi-armed bandits + Monte Carlo simulation
 - `2026-12-01` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-01-largest-rectangle-histogram): **Largest rectangle in a histogram (and maximal rectangle)** · C++
-- `2026-11-30` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-11-30-hardware-refresh-planner): **Hardware Refresh Planner** · Data Center Ops · TCO/NPV model + knapsack DP + wait-for-next-gen option
-- `2026-11-30` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-11-30-visitor-pattern-expression-ast): **Visitor pattern (expression AST: eval, print, derivative)** · Java
 
-<sub>60 applied-AI projects · 60 algorithm entries · updated automatically every day</sub>
+<sub>61 applied-AI projects · 61 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
