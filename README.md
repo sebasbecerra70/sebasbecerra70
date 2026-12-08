@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2026-12-08` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-08-parking-lot-ood): **Parking lot (object-oriented design)** · Java
 - `2026-12-07` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-07-url-router-matcher): **URL router (trie with params and wildcards)** · TypeScript
 - `2026-12-06` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-06-run-length-encoding): **Run-length encoding (text and bytes)** · Python
 - `2026-12-05` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-05-trapping-rain-water): **Trapping rain water (two pointers, stack, and 2D heap)** · C++
 - `2026-12-04` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-04-concurrent-bank-transfers): **Concurrent bank transfers (deadlock-free lock ordering)** · Java
 - `2026-12-03` [ai-lab](https://github.com/sebasbecerra70/ai-lab/tree/main/projects/2026-12-03-kpi-narrator): **KPI Narrator** · Operations · price-volume-mix variance + LLM narrative with faithfulness check
-- `2026-12-03` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-03-line-diff-lcs): **Line diff via longest common subsequence** · TypeScript
 
-<sub>61 applied-AI projects · 65 algorithm entries · updated automatically every day</sub>
+<sub>61 applied-AI projects · 66 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
