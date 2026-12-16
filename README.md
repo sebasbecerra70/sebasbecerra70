@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2026-12-16` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-16-vending-machine-state-pattern): **Vending machine (State pattern + change making)** · Java
 - `2026-12-15` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-15-min-stack-and-max-queue): **Min stack and max queue (O(1) extremes)** · TypeScript
 - `2026-12-14` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-14-three-sum-two-pointers): **3Sum with two pointers** · Python
 - `2026-12-13` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-13-rotate-array-in-place): **Rotate an array in place (reversal and cycle methods)** · C++
 - `2026-12-12` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-12-elevator-scheduler-ood): **Elevator scheduler (LOOK algorithm + dispatcher)** · Java
 - `2026-12-11` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-11-a-star-pathfinding): **A* pathfinding on a grid** · TypeScript
-- `2026-12-10` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-10-matrix-spiral-and-rotate): **Matrix spiral order and in-place rotation** · Python
 
-<sub>61 applied-AI projects · 73 algorithm entries · updated automatically every day</sub>
+<sub>61 applied-AI projects · 74 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
