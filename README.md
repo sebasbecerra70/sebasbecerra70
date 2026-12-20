@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2026-12-20` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-20-library-system-ood): **Library management system (object-oriented design)** · Java
 - `2026-12-19` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-19-circular-buffer): **Circular buffer (ring buffer)** · TypeScript
 - `2026-12-18` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-18-reservoir-sampling): **Reservoir sampling (uniform and weighted)** · Python
 - `2026-12-17` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-17-kadane-max-subarray): **Kadane's algorithm (maximum subarray sum)** · C++
 - `2026-12-16` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-16-vending-machine-state-pattern): **Vending machine (State pattern + change making)** · Java
 - `2026-12-15` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-15-min-stack-and-max-queue): **Min stack and max queue (O(1) extremes)** · TypeScript
-- `2026-12-14` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-14-three-sum-two-pointers): **3Sum with two pointers** · Python
 
-<sub>61 applied-AI projects · 77 algorithm entries · updated automatically every day</sub>
+<sub>61 applied-AI projects · 78 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
