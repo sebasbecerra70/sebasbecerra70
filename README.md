@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2026-12-25` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-25-lca-binary-lifting): **Lowest common ancestor (binary lifting)** · C++
 - `2026-12-24` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-24-matrix-chain-multiplication): **Matrix chain multiplication (interval DP)** · Java
 - `2026-12-23` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-23-generic-priority-queue): **Generic indexed priority queue (update and remove)** · TypeScript
 - `2026-12-22` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-22-shunting-yard-evaluator): **Shunting-yard expression evaluator** · Python
 - `2026-12-21` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-21-dutch-national-flag): **Dutch national flag (three-way partition)** · C++
 - `2026-12-20` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-20-library-system-ood): **Library management system (object-oriented design)** · Java
-- `2026-12-19` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-19-circular-buffer): **Circular buffer (ring buffer)** · TypeScript
 
-<sub>61 applied-AI projects · 82 algorithm entries · updated automatically every day</sub>
+<sub>61 applied-AI projects · 83 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
