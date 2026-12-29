@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2026-12-29` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-29-topological-sort-dfs): **Topological sort (DFS with cycle detection)** · C++
 - `2026-12-28` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-28-longest-common-subsequence): **Longest common subsequence (DP + reconstruction)** · Java
 - `2026-12-27` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-27-k-way-merge): **K-way merge (min-heap over sorted sources)** · TypeScript
 - `2026-12-26` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-26-bellman-ford): **Bellman-Ford (negative weights and cycle detection)** · Python
 - `2026-12-25` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-25-lca-binary-lifting): **Lowest common ancestor (binary lifting)** · C++
 - `2026-12-24` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-24-matrix-chain-multiplication): **Matrix chain multiplication (interval DP)** · Java
-- `2026-12-23` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-23-generic-priority-queue): **Generic indexed priority queue (update and remove)** · TypeScript
 
-<sub>61 applied-AI projects · 86 algorithm entries · updated automatically every day</sub>
+<sub>61 applied-AI projects · 87 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
