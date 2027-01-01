@@ -28,14 +28,14 @@
 
 ### 🚀 Latest
 <!-- LATEST:START -->
+- `2027-01-01` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2027-01-01-word-break): **Word break (DP + all segmentations)** · Java
 - `2026-12-31` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-31-schema-validator): **Schema validator with inferred static types** · TypeScript
 - `2026-12-30` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-30-floyd-warshall): **Floyd-Warshall all-pairs shortest paths** · Python
 - `2026-12-29` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/cpp/2026-12-29-topological-sort-dfs): **Topological sort (DFS with cycle detection)** · C++
 - `2026-12-28` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/java/2026-12-28-longest-common-subsequence): **Longest common subsequence (DP + reconstruction)** · Java
 - `2026-12-27` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/typescript/2026-12-27-k-way-merge): **K-way merge (min-heap over sorted sources)** · TypeScript
-- `2026-12-26` [code-a-day](https://github.com/sebasbecerra70/code-a-day/tree/main/python/2026-12-26-bellman-ford): **Bellman-Ford (negative weights and cycle detection)** · Python
 
-<sub>61 applied-AI projects · 89 algorithm entries · updated automatically every day</sub>
+<sub>61 applied-AI projects · 90 algorithm entries · updated automatically every day</sub>
 <!-- LATEST:END -->
 
 ### Toolbox
